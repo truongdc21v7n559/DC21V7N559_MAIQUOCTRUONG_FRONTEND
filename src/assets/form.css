@@ -1,0 +1,18 @@
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-control {
+    width: 100%;
+    padding: 0.375rem 0.75rem;
+    box-sizing: border-box;
+}
+
+.error-feedback {
+    color: red;
+    font-size: 0.875rem;
+}
+
+.btn {
+    margin-right: 0.5rem;
+}
