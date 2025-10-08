@@ -12,10 +12,16 @@ export default defineConfig({
   ],
   resolve: {
     alias: {
-      '@': fileURLToPath(new URL('./src', import.meta.url))
+      '@': fileURLToPath(new URL('./src', import.meta.url)),
     },
   },
   server: {
-    port: 3001, // 👉 Cấu hình port cho ứng dụng frontend
+    port: 3001, // Vue app chạy ở cổng 3001
+    proxy: {
+      '/api': {
+        target: 'http://localhost:3000', // Backend API server
+        changeOrigin: true,
+      },
+    },
   },
 })
