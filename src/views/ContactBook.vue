@@ -42,6 +42,20 @@
             <i class="fas fa-edit"></i> Hiệu chỉnh
           </span>
         </router-link>
+
+        <!-- Thông tin chi tiết -->
+        <div class="mt-3">
+          <p><strong>Email:</strong> {{ activeContact.email }}</p>
+          <p><strong>Điện thoại:</strong> {{ activeContact.phone }}</p>
+          <p><strong>Địa chỉ:</strong> {{ activeContact.address }}</p>
+          <p><strong>Nghề nghiệp:</strong> {{ activeContact.profession }}</p>
+          <!-- thêm nghề nghiệp -->
+          <p>
+            <strong>Yêu thích:</strong>
+            <span v-if="activeContact.favorite">⭐ Có</span>
+            <span v-else>Không</span>
+          </p>
+        </div>
       </div>
 
       <div class="col-md-8" v-else>
